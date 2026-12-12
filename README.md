@@ -4,6 +4,9 @@ All-in-one CLEO gameplay pack, crisp Hebrew font & GXT fixes, extended draw dist
 
 ![Features & Controls](assets/features_controls.png)
 
+### In-Game Preview
+![In-Game Preview](assets/ingame_preview.png)
+
 ## Features
 
 - **Azrieli Center Spawn (`F5`)**: Automatically teleports CJ to Azrieli Plaza on spawn and anytime you press `F5`.
